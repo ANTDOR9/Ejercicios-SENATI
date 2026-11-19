@@ -1,0 +1,14 @@
+# Resultados que genera la app (fotos de evidencia, videos y CSV)
+salida/
+# Modelos YOLO: se descargan solos la primera vez
+*.pt
+# Videos e imagenes de prueba
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.jpeg
+*.png
+# Entorno virtual y versiones generadas por el instalador
+.venv/
+entorno/versiones_instaladas.txt

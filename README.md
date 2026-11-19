@@ -15,6 +15,7 @@ Repositorio de prácticas y ejercicios de la carrera **Ingeniería de Software c
 <a href="01_MACHINE_LEARNING_Y_NLP/06_TRABAJO_FINAL"><img src="https://img.shields.io/badge/🏁_Trabajo_Final-6A1B9A?style=for-the-badge" /></a>
 <a href="02_FUNDAMENTOS_IA_Y_ALGORITMIA"><img src="https://img.shields.io/badge/📐_Fundamentos_IA-0D47A1?style=for-the-badge" /></a>
 <a href="03_MACHINE_LEARNING_Y_DEEP_LEARNING"><img src="https://img.shields.io/badge/🧠_ML_y_Deep_Learning-C62828?style=for-the-badge" /></a>
+<a href="04_AI_WITH_MACHINE_LEARNING_IN_JAVA"><img src="https://img.shields.io/badge/☕_IA_con_ML_en_Java-E76F00?style=for-the-badge" /></a>
 <a href="DOCUMENTACION%20TEORICA"><img src="https://img.shields.io/badge/📚_Documentación_Teórica-616161?style=for-the-badge" /></a>
 </p>
 
@@ -51,6 +52,19 @@ Repositorio de prácticas y ejercicios de la carrera **Ingeniería de Software c
 | # | Carpeta | Contenido | Estado |
 |---|---|---|---|
 | 01 | [Prácticas](03_MACHINE_LEARNING_Y_DEEP_LEARNING/01_PRACTICAS) | K-Means, PCA, escalado, métricas de clustering y método del codo | 🔄 |
+| — | [Clase 1](03_MACHINE_LEARNING_Y_DEEP_LEARNING/CLASE%201) | Primeros ejercicios del curso | ✅ |
+| — | [Clase 2](03_MACHINE_LEARNING_Y_DEEP_LEARNING/CLASE%202%20ANTHONY) | Comparación de clasificadores, softmax, CNN con MNIST, aumento de datos y Dropout | ✅ |
+| — | [Clase 3](03_MACHINE_LEARNING_Y_DEEP_LEARNING/CLASE%203) | Titanic con PCA y red binaria, Iris multiclase, CNN con imágenes en escala de grises | ✅ |
+| — | [Material complementario](03_MACHINE_LEARNING_Y_DEEP_LEARNING/MATERIAL_COMPLEMENTARIO) | Talleres de clasificación binaria y multiclase, embeddings | 📚 |
+
+### 04_AI_WITH_MACHINE_LEARNING_IN_JAVA/ — Curso: Artificial Intelligence with Machine Learning in Java (Oracle) · PIAD-428 (en progreso 🔄)
+
+| # | Carpeta | Contenido | Estado |
+|---|---|---|---|
+| 00 | [Material del curso](04_AI_WITH_MACHINE_LEARNING_IN_JAVA/00_MATERIAL_DEL_CURSO) | Índice del material del profe (los PDF y PPT se guardan solo en la PC) | 📚 |
+| 01 | [Oracle corregido](04_AI_WITH_MACHINE_LEARNING_IN_JAVA/01_ORACLE_CORREGIDO) | Material Oracle en español revisado, con el código Java corregido y lista de erratas | ✅ |
+| 02 | [Ejercicios](04_AI_WITH_MACHINE_LEARNING_IN_JAVA/02_EJERCICIOS) | Java: datos, flujo ML, árboles binarios, recursividad, recorridos, juego Sí/No, entropía, ID3 y KNN | ✅ |
+| 03 | [App YOLO Zona Segura](04_AI_WITH_MACHINE_LEARNING_IN_JAVA/03_APP_YOLO_ZONA_SEGURA) | Python + YOLO + OpenCV + Flask: personas en zona restringida, aforo y celulares | ✅ |
 
 ### Otras carpetas
 
@@ -59,13 +73,21 @@ Repositorio de prácticas y ejercicios de la carrera **Ingeniería de Software c
 
 <br>
 
-## ⚙️ Cómo ejecutar los notebooks
+## ⚙️ Cómo ejecutar
 
 ```bash
 pip install pandas numpy scikit-learn tensorflow sqlalchemy matplotlib seaborn jupyter
 ```
 
 Abre el notebook deseado en Jupyter, VS Code o tu editor preferido, y ejecuta las celdas en orden de arriba hacia abajo.
+
+**Ejercicios en Java (curso 04):** necesitas un JDK 11 o superior.
+
+```bash
+cd 04_AI_WITH_MACHINE_LEARNING_IN_JAVA/02_EJERCICIOS/S03_ARBOLES_BINARIOS
+javac *.java
+java Main
+```
 
 <br>
 

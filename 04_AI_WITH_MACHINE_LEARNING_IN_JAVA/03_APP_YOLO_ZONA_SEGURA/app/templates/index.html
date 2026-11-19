@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zona Segura · YOLO</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header>
+  <h1>Zona Segura</h1>
+  <p>Detecta personas con YOLO, vigila una zona restringida, controla el aforo y avisa si aparece un celular.</p>
+</header>
+
+<main>
+  <section class="izquierda">
+    <nav class="pestanas">
+      <button data-modo="foto" class="activa">Foto</button>
+      <button data-modo="video">Video</button>
+      <button data-modo="camara">Camara</button>
+    </nav>
+
+    <div id="escenario">
+      <img id="vista" alt="">
+      <video id="camara" muted playsinline></video>
+      <canvas id="lienzo"></canvas>
+      <p id="vacio">Elige una foto, un video o activa la camara.</p>
+    </div>
+
+    <div class="controles" id="ctl-foto">
+      <input type="file" id="archivoFoto" accept="image/*">
+      <button id="btnFoto" class="principal" disabled>Analizar foto</button>
+    </div>
+    <div class="controles oculto" id="ctl-video">
+      <input type="file" id="archivoVideo" accept="video/*">
+      <button id="btnVideo" class="principal" disabled>Procesar video</button>
+      <button id="btnCancelar" class="peligro" disabled>Cancelar</button>
+    </div>
+    <div class="controles oculto" id="ctl-camara">
+      <button id="btnCamara" class="principal">Iniciar camara</button>
+      <button id="btnParar" class="peligro" disabled>Detener</button>
+    </div>
+
+    <div class="controles">
+      <button id="btnZona">Dibujar zona</button>
+      <button id="btnZonaDefecto">Zona por defecto</button>
+      <span id="ayuda" class="suave">La zona roja es el area prohibida.</span>
+    </div>
+    <div id="barra" class="oculto"><div></div></div>
+    <p id="mensaje"></p>
+    <div id="resultadoVideo"></div>
+  </section>
+
+  <aside>
+    <div class="tarjeta">
+      <div id="estado" class="estado ok">TODO EN ORDEN</div>
+      <div class="numeros">
+        <div><b id="nPersonas">0</b><span>personas</span></div>
+        <div><b id="nZona">0</b><span>en zona</span></div>
+        <div><b id="nCelulares">0</b><span>celulares</span></div>
+        <div><b id="nDistintas">0</b><span>personas distintas</span></div>
+        <div><b id="nAlertas">0</b><span>alertas</span></div>
+        <div><b id="nFotograma">0</b><span>fotograma</span></div>
+      </div>
+    </div>
+
+    <div class="tarjeta">
+      <h2>Ajustes</h2>
+      <label>Confianza minima: <b id="txtConfianza">40</b> %
+        <input type="range" id="confianza" min="10" max="90" value="40"></label>
+      <label>Aforo maximo: <input type="number" id="aforo" min="1" max="100" value="{{ aforo }}"></label>
+      <label class="check"><input type="checkbox" id="celular" checked> Avisar si hay celulares</label>
+    </div>
+
+    <div class="tarjeta">
+      <h2>Ultimas alertas (<span id="totalAlertas">0</span>)</h2>
+      <div id="listaAlertas" class="suave">Aun no hay alertas.</div>
+      <a href="/salida/registro.csv" download class="enlace">Descargar registro CSV</a>
+    </div>
+  </aside>
+</main>
+
+<script>const ZONA_DEFECTO = {{ zona | safe }};</script>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

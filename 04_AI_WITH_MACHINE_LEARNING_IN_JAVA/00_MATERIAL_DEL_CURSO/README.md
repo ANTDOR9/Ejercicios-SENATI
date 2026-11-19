@@ -1,5 +1,7 @@
 # Material del curso (enviado por el profesor)
 
+> Esta carpeta **no se sube a GitHub** (está en el `.gitignore`): los PDF, presentaciones y documentos quedan solo en la PC. Este README sirve de índice de lo que hay.
+
 | Carpeta | Contenido |
 |---|---|
 | `SESIONES/` | Las 8 presentaciones de clase (Instructor: Jesús Romero Villanueva) |
