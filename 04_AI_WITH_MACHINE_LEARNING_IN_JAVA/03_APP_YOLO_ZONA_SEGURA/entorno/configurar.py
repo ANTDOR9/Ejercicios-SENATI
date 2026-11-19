@@ -11,7 +11,8 @@ from pathlib import Path
 carpeta_app = Path(__file__).resolve().parent.parent      # 03_APP_YOLO_ZONA_SEGURA
 entorno = carpeta_app / ".venv"
 python_entorno = entorno / "Scripts" / "python.exe"
-LIBRERIAS = ["opencv-python", "ultralytics", "mediapipe", "lap", "flask"]
+# mediapipe 0.10.21: version que usa la clase (trae la API clasica mp.solutions: manos, rostro, pose)
+LIBRERIAS = ["opencv-python", "ultralytics", "mediapipe==0.10.21", "lap", "flask"]
 
 print("\nCarpeta de la app:", carpeta_app)
 
