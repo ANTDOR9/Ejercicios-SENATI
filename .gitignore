@@ -1,13 +1,63 @@
+# ===================================================
+# Ejercicios-SENATI · archivos que NO se suben a GitHub
+# ===================================================
+
+# --- Material personal ---
 Claude outputs/
 
-# Entorno virtual de Python (no subir)
-tfenv/
+# Guias de estudio personales
+02_FUNDAMENTOS_IA_Y_ALGORITMIA/02_ALGEBRA_Y_ESTADISTICA/guia_repaso_vectores_matrices.docx
+02_FUNDAMENTOS_IA_Y_ALGORITMIA/03_REDES_NEURONALES/preparacion_clase_rna_regresion_logistica.docx
 
-# Archivos generados automáticamente
+# --- Entornos virtuales de Python (pesan cientos de MB) ---
+tfenv/
+venv/
+.venv/
+env/
+*/tfenv/
+*/venv/
+
+# --- Python y Jupyter generados automaticamente ---
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
 
-# Guias de estudio personales (no subir)
-02_FUNDAMENTOS_IA_Y_ALGORITMIA/02_ALGEBRA_Y_ESTADISTICA/guia_repaso_vectores_matrices.docx
-02_FUNDAMENTOS_IA_Y_ALGORITMIA/03_REDES_NEURONALES/preparacion_clase_rna_regresion_logistica.docx
+# --- Datasets de imagenes descargados (miles de archivos) ---
+# Ej.: CLASE 3/nalocal/archive(6) = dataset de emociones 48x48 (train/test/validation)
+archive/
+archive(*)/
+# Carpeta recomendada para guardar cualquier dataset pesado sin subirlo
+datasets_locales/
+# Caches de librerias si se descargan dentro del repo
+tensorflow_datasets/
+scikit_learn_data/
+.keras/
+kagglehub/
+
+# --- Modelos entrenados y registros de entrenamiento ---
+*.h5
+*.keras
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.tflite
+*.joblib
+saved_model/
+checkpoints/
+logs/
+mlruns/
+
+# --- Java (curso 04) ---
+*.class
+bin/
+out/
+.metadata/
+
+# --- Archivos temporales del sistema y de Office ---
+~$*
+*.tmp
+Thumbs.db
+desktop.ini
+.DS_Store
